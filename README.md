@@ -2,6 +2,8 @@
 
 Sistem ini mengimplementasikan mesin tiket digital berbasis FPGA pada board Zybo Z7-10 dengan harga satu tiket sebesar **6 unit**. Logika perangkat keras menerima masukan nilai uang 1, 2, dan 5 unit melalui tombol fisik, mengelola status transaksi menggunakan Finite State Machine, serta menampilkan saldo, kembalian, dan status transaksi melalui LED biner dan LED RGB.
 
+Buat jalanin file proyeknya, buka vivado terus pilih tcl console (ada di dalam menu window) lalu ketik "source {C:/PSD/FINPRO-PSD-KEL5-main/buat_proyek.tcl}" ganti lokasi file sesuai lokasi file lokal.
+
 ## 1. Ringkasan File
 
 | File | Fungsi |
