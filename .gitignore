@@ -1,0 +1,7 @@
+build_ticket/
+.Xil/
+*.jou
+*.log
+*.wdb
+*.vcd
+*.cf
